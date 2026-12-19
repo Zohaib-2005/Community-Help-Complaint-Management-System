@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Community Help - a simple platform to report and track local community issues.">
+  <title>Community Help | Better Neighbourhoods Start Here</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> A small step from you can make a big difference in your community.</div>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">C</span><span>community<span class="brand-light">help</span><small>YOUR VOICE. YOUR COMMUNITY.</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#how" class="nav-link">How it works</a>
+      <a href="#submit" class="nav-link">Report an issue</a>
+      <a href="#my-complaints" class="nav-link auth-only hidden">My complaints</a>
+      <a href="#admin" class="nav-link admin-only hidden">Admin</a>
+      <a href="#login" class="nav-login guest-only">Log in</a>
+      <a href="#register" class="nav-cta guest-only">Get started <span>↗</span></a>
+      <button id="logoutBtn" class="nav-login auth-only hidden">Log out</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page active" id="home">
+      <div class="hero container">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> COMMUNITY POWERED CHANGE</div>
+          <h1>Let's make our<br><span>neighbourhood</span><br>a better place.</h1>
+          <p class="hero-text">See a problem in your area? Don't let it go unnoticed. Report local issues, follow their progress, and be part of the change your community deserves.</p>
+          <div class="hero-actions">
+            <a href="#submit" class="btn btn-primary">Report a problem <span>↗</span></a>
+            <a href="#how" class="btn btn-ghost">See how it works <span>↓</span></a>
+          </div>
+          <div class="hero-trust"><div class="avatar-stack"><i>R</i><i>A</i><i>S</i><i>+</i></div><span><strong>Every voice matters.</strong><br>Stronger communities start together.</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="art-glow"></div>
+          <div class="art-card main-art-card">
+            <div class="art-top"><span class="live-dot"></span> COMMUNITY ACTIVITY <span class="art-more">•••</span></div>
+            <div class="art-map">
+              <div class="map-road road-one"></div><div class="map-road road-two"></div><div class="map-road road-three"></div>
+              <div class="map-block block-one"></div><div class="map-block block-two"></div><div class="map-block block-three"></div><div class="map-block block-four"></div>
+              <span class="map-pin pin-one">⌖</span><span class="map-pin pin-two">⌖</span><span class="map-pin pin-three">⌖</span>
+              <span class="map-label label-one">Street light</span><span class="map-label label-two">Clean-up</span>
+            </div>
+            <div class="art-bottom"><div><small>COMMUNITY FIRST</small><strong>Small actions. Real impact.</strong></div><span class="round-arrow">↗</span></div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon green">✓</span><div><strong>Issue resolved!</strong><small>Your voice made it happen.</small></div></div>
+          <div class="floating-note note-bottom"><span class="note-icon orange">✦</span><div><strong>Make a difference</strong><small>One report at a time.</small></div></div>
+          <div class="hero-sparkle">✳</div>
+        </div>
+      </div>
+      <div class="container stats-strip">
+        <div><strong>01</strong><span>Speak up about<br>local issues</span></div>
+        <div><strong>02</strong><span>Stay informed<br>at every step</span></div>
+        <div><strong>03</strong><span>Build a cleaner,<br>safer community</span></div>
+        <div class="stats-note">CHANGE STARTS<br><b>WITH US.</b></div>
+      </div>
+      <section class="section soft-section">
+        <div class="container">
+          <div class="section-heading"><div><div class="eyebrow">WHAT CAN YOU REPORT?</div><h2>Local issues. <span>Real solutions.</span></h2></div><p>From cleaner streets to safer public spaces, every report helps bring attention to the things that matter.</p></div>
+          <div class="issue-grid">
+            <article class="issue-card"><span class="issue-icon mint">♧</span><h3>Waste & cleanliness</h3><p>Garbage collection, littering and dirty public spaces.</p></article>
+            <article class="issue-card"><span class="issue-icon peach">☼</span><h3>Street lighting</h3><p>Broken streetlights and dark public pathways.</p></article>
+            <article class="issue-card"><span class="issue-icon blue">⌁</span><h3>Roads & drainage</h3><p>Potholes, blocked drains and damaged roads.</p></article>
+            <article class="issue-card"><span class="issue-icon lilac">◉</span><h3>Water & sanitation</h3><p>Water shortages, leaks and sanitation concerns.</p></article>
+          </div>
+        </div>
+      </section>
+      <section class="container cta-band"><div><div class="eyebrow light-eyebrow">YOUR COMMUNITY NEEDS YOU</div><h2>Notice something?<br>Say something.</h2><p>It takes less than a few minutes to submit a report.</p></div><a href="#submit" class="btn btn-white">Submit a complaint <span>↗</span></a></section>
+    </section>
+
+    <section class="page" id="about">
+      <div class="page-banner"><div class="container"><div class="eyebrow">ABOUT COMMUNITY HELP</div><h1>Better places begin<br>with <span>people like you.</span></h1><p>We believe every resident deserves a simple way to raise local concerns and stay informed.</p></div></div>
+      <div class="container content-section about-layout"><div><div class="eyebrow">OUR PURPOSE</div><h2>A simple platform for a <span>stronger community.</span></h2></div><div><p>Community Help is an educational community-support platform designed to make local issue reporting easier. Residents can submit concerns, while administrators can review reports and update their progress.</p><p>Our goal is to encourage participation, improve communication and create a clear record of community concerns. This student project is a demonstration prototype, not an official government service.</p><a href="#submit" class="text-link">Report an issue <span>↗</span></a></div></div>
+      <div class="container values-grid"><article><span>01</span><h3>Accessibility</h3><p>A clear and simple reporting process for everyone.</p></article><article><span>02</span><h3>Transparency</h3><p>Residents can follow the status of their reports.</p></article><article><span>03</span><h3>Participation</h3><p>Encouraging people to take part in local improvement.</p></article></div>
+    </section>
+
+    <section class="page" id="how">
+      <div class="page-banner"><div class="container"><div class="eyebrow">THREE SIMPLE STEPS</div><h1>From concern<br>to <span>community action.</span></h1><p>Reporting an issue should be easy. Here's how Community Help works.</p></div></div>
+      <div class="container steps-grid"><article><div class="step-number">01</div><span class="step-symbol">✎</span><h3>Tell us what's wrong</h3><p>Create an account and describe the issue, its category and where it is happening.</p></article><article><div class="step-number">02</div><span class="step-symbol">◎</span><h3>Our admin reviews it</h3><p>The administrator checks the report and updates its progress in the system.</p></article><article><div class="step-number">03</div><span class="step-symbol">✓</span><h3>Track the progress</h3><p>Log in anytime to see whether your complaint is pending, in progress or resolved.</p></article></div>
+    </section>
+
+    <section class="page" id="login">
+      <div class="auth-wrap container"><div class="auth-side"><div class="eyebrow light-eyebrow">WELCOME BACK</div><h2>Your voice<br>still <span>matters.</span></h2><p>Log in to follow your reports and stay connected with your community.</p><div class="auth-side-mark">C</div></div><div class="auth-card"><div class="eyebrow">YOUR ACCOUNT</div><h2>Welcome back</h2><p class="muted">Enter your details to continue.</p><form id="loginForm"><label>Email address<input type="email" name="email" placeholder="you@example.com" required></label><label>Password<input type="password" name="password" placeholder="Enter your password" required></label><button class="btn btn-primary full-btn" type="submit">Log in <span>↗</span></button><div class="form-message" id="loginMessage"></div></form><p class="auth-switch">New to Community Help? <a href="#register">Create an account</a></p></div></div>
+    </section>
+
+    <section class="page" id="register">
+      <div class="auth-wrap container"><div class="auth-side"><div class="eyebrow light-eyebrow">BE PART OF THE CHANGE</div><h2>Let's build<br>better <span>together.</span></h2><p>Create your free account and help make your neighbourhood a better place.</p><div class="auth-side-mark">C</div></div><div class="auth-card"><div class="eyebrow">GET STARTED</div><h2>Create an account</h2><p class="muted">It only takes a minute.</p><form id="registerForm"><label>Full name<input type="text" name="name" placeholder="Your full name" required maxlength="100"></label><label>Email address<input type="email" name="email" placeholder="you@example.com" required></label><label>Password<input type="password" name="password" placeholder="At least 8 characters" minlength="8" required></label><button class="btn btn-primary full-btn" type="submit">Create account <span>↗</span></button><div class="form-message" id="registerMessage"></div></form><p class="auth-switch">Already registered? <a href="#login">Log in</a></p></div></div>
+    </section>
+
+    <section class="page" id="submit">
+      <div class="container form-page"><div class="form-intro"><div class="eyebrow">MAKE YOUR VOICE HEARD</div><h1>Report a local<br><span>community issue.</span></h1><p>Share a few details about the problem. Your report will be saved so you can follow its progress.</p><div class="form-tip"><span>✦</span><div><strong>Helpful tip</strong><p>Choose a clear title and provide an accurate location so the issue is easy to understand.</p></div></div></div><div class="form-panel"><div class="panel-heading"><div><h2>Complaint details</h2><p>Fields marked with * are required.</p></div><span class="panel-step">01 / 01</span></div><form id="complaintForm"><label>Complaint title *<input name="title" placeholder="e.g. Garbage not collected on our street" maxlength="150" required></label><label>Issue category *<select name="category" required><option value="">Select a category</option><option>Waste & Cleanliness</option><option>Street Lighting</option><option>Roads & Drainage</option><option>Water & Sanitation</option><option>Public Safety</option><option>Other</option></select></label><label>Location *<input name="location" placeholder="Area, street or nearby landmark" maxlength="180" required></label><label>Describe the issue *<textarea name="description" rows="5" placeholder="Explain what happened and how it affects the community..." required></textarea></label><button class="btn btn-primary full-btn" type="submit">Submit complaint <span>↗</span></button><div class="form-message" id="complaintMessage"></div></form></div></div>
+    </section>
+
+    <section class="page" id="my-complaints">
+      <div class="container dashboard-page"><div class="dashboard-heading"><div><div class="eyebrow">YOUR ACTIVITY</div><h1>My <span>complaints.</span></h1><p>Keep track of the issues you've reported.</p></div><a href="#submit" class="btn btn-primary">New complaint <span>↗</span></a></div><div id="myComplaintList" class="complaint-list"><div class="loading">Loading your complaints...</div></div></div>
+    </section>
+
+    <section class="page" id="admin">
+      <div class="container dashboard-page"><div class="dashboard-heading"><div><div class="eyebrow">CONTROL CENTRE</div><h1>Admin <span>dashboard.</span></h1><p>Review community reports and keep their progress up to date.</p></div><span class="admin-chip">ADMINISTRATOR</span></div><div class="metric-grid" id="adminStats"><div class="metric"><small>Total reports</small><strong>—</strong></div><div class="metric"><small>Pending</small><strong>—</strong></div><div class="metric"><small>In progress</small><strong>—</strong></div><div class="metric"><small>Resolved</small><strong>—</strong></div></div><div class="table-panel"><div class="table-heading"><div><h2>All complaints</h2><p>Review and update submitted reports.</p></div><button class="btn btn-outline btn-small" id="refreshAdmin">↻ Refresh</button></div><div class="table-scroll"><table><thead><tr><th>Complaint</th><th>Citizen</th><th>Location</th><th>Date</th><th>Status</th><th>Update</th></tr></thead><tbody id="adminTable"><tr><td colspan="6" class="empty-cell">Loading reports...</td></tr></tbody></table></div></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="brand brand-footer" href="#home"><span class="brand-mark">C</span><span>community<span class="brand-light">help</span><small>YOUR VOICE. YOUR COMMUNITY.</small></span></a><p>Better neighbourhoods begin when<br>we listen, care and take action.</p><div class="footer-links"><a href="#about">About</a><a href="#how">How it works</a><a href="#submit">Report an issue</a></div></div><div class="container footer-bottom"><span>© 2026 Community Help · Web Technologies CEP Project</span><span>Made for stronger communities <b>♥</b></span></div></footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
